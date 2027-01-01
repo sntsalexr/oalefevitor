@@ -1,0 +1,7 @@
+# https://oalefevitor.vercel.app/robots.txt
+# Todo o site pode ser rastreado (Googlebot, Applebot, Bingbot e demais).
+# O Applebot segue as regras do Googlebot e, na falta delas, as de "*".
+User-agent: *
+Allow: /
+
+Sitemap: https://oalefevitor.vercel.app/sitemap.xml
